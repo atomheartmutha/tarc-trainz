@@ -2,6 +2,17 @@
 
 A playful, data-driven Louisville mobility demo built for GitHub Pages.
 
+## Development Setup
+
+If you need to rebuild the JavaScript bundle (e.g., after modifying `app.js`):
+
+```bash
+npm install
+npm run build
+```
+
+This bundles `app.js` with Vercel Web Analytics into `app.bundle.js`.
+
 ## Run locally
 
 1. Unzip the folder.

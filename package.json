@@ -4,6 +4,7 @@
   "description": "A playful, data-driven Louisville mobility demo built for GitHub Pages.",
   "main": "app.js",
   "scripts": {
+    "build": "esbuild app.js --bundle --outfile=app.bundle.js --format=iife",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -18,6 +19,10 @@
   },
   "homepage": "https://github.com/atomheartmutha/tarc-trainz#readme",
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "gtfs-realtime-bindings": "^2.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1"
   }
 }
