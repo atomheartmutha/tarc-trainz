@@ -21,7 +21,9 @@ const fileMap = {
   railroads:"data/railroads.geojson",
   development:"data/development_zones.geojson",
   cameras:"data/traffic_cameras.geojson",
-  roads:"data/major_roads.geojson"
+  roads:"data/major_roads.geojson",
+  circulator:"data/urban_core_circulator.geojson",
+  brt:"data/proposed_brt.geojson"
 };
 
 function safeName(p={}) {
@@ -44,6 +46,8 @@ function lineStyle(key, feature) {
     const phase = Number(feature?.properties?.phase || 1);
     return { color:palette[(phase-1)%palette.length], weight:7, opacity:.95 };
   }
+  if (key === "circulator") return {color:"#ffd447",weight:6,opacity:.95,dashArray:"3 5"};
+  if (key === "brt") return {color:"#21d4e8",weight:5,opacity:.88,dashArray:"10 6"};
   if (key === "injury") return {color:"#ff5b5b",weight:4,opacity:.72};
   if (key === "railroads") return {color:"#9d8aac",weight:2,opacity:.65,dashArray:"5 6"};
   if (key === "roads") return {color:"#74697c",weight:1,opacity:.35};

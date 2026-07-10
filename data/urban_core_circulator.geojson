@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "name": "TARC Trainz Urban Core Circulator",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "LOOP",
+        "corridor": "Urban Core Circulator",
+        "mode": "Streetcar / electric circulator",
+        "frequency": "Every 5\u20137 minutes",
+        "purpose": "Waterfront, Museum Row, KICC, Whiskey Row, NuLu, Medical District, Old Louisville, and UofL",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -85.7585,
+            38.255
+          ],
+          [
+            -85.7665,
+            38.257
+          ],
+          [
+            -85.758,
+            38.252
+          ],
+          [
+            -85.7475,
+            38.2525
+          ],
+          [
+            -85.7375,
+            38.2535
+          ],
+          [
+            -85.7315,
+            38.2575
+          ],
+          [
+            -85.7395,
+            38.2465
+          ],
+          [
+            -85.7465,
+            38.246
+          ],
+          [
+            -85.7545,
+            38.232
+          ],
+          [
+            -85.7585,
+            38.2155
+          ],
+          [
+            -85.75,
+            38.2285
+          ],
+          [
+            -85.758,
+            38.244
+          ],
+          [
+            -85.7585,
+            38.255
+          ]
+        ]
+      }
+    }
+  ]
+}

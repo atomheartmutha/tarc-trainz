@@ -1,33 +1,462 @@
 {
-"type": "FeatureCollection",
-"name": "louisville_light_rail_station_concept_geojson_rebuild",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Dixie/Valley Station", "lat": 38.107, "lon": -85.868, "rationale": "southwest park-and-ride; Dixie HIN anchor" }, "geometry": { "type": "Point", "coordinates": [ -85.868, 38.107 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Dixie/PRP", "lat": 38.141, "lon": -85.844, "rationale": "large southwest catchment; bus transfer" }, "geometry": { "type": "Point", "coordinates": [ -85.844, 38.141 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Dixie/Shively", "lat": 38.195, "lon": -85.807, "rationale": "Shively commercial node; railbelt proximity" }, "geometry": { "type": "Point", "coordinates": [ -85.807, 38.195 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Russell/Broadway", "lat": 38.249, "lon": -85.787, "rationale": "west Louisville equity + high injury" }, "geometry": { "type": "Point", "coordinates": [ -85.787, 38.249 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Downtown Transit Mall", "lat": 38.252, "lon": -85.758, "rationale": "core transfer; tourism/jobs" }, "geometry": { "type": "Point", "coordinates": [ -85.758, 38.252 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "NuLu/Medical Center", "lat": 38.25, "lon": -85.738, "rationale": "hospitality, medical jobs, tourism" }, "geometry": { "type": "Point", "coordinates": [ -85.738, 38.25 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Highlands/Baxter", "lat": 38.242, "lon": -85.724, "rationale": "high-ridership nightlife corridor" }, "geometry": { "type": "Point", "coordinates": [ -85.724, 38.242 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Bardstown/Eastern Pkwy", "lat": 38.223, "lon": -85.705, "rationale": "University/Highlands transfer" }, "geometry": { "type": "Point", "coordinates": [ -85.705, 38.223 ] } },
-{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Buechel", "lat": 38.192, "lon": -85.652, "rationale": "Bardstown Road safety terminus" }, "geometry": { "type": "Point", "coordinates": [ -85.652, 38.192 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Downtown/Convention Center", "lat": 38.252, "lon": -85.758, "rationale": "transfer to Red/Green; events" }, "geometry": { "type": "Point", "coordinates": [ -85.758, 38.252 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Old Louisville/UofL", "lat": 38.219, "lon": -85.761, "rationale": "student/job market" }, "geometry": { "type": "Point", "coordinates": [ -85.761, 38.219 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Churchill Downs", "lat": 38.202, "lon": -85.772, "rationale": "tourism/event demand" }, "geometry": { "type": "Point", "coordinates": [ -85.772, 38.202 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Fairgrounds/Expo Center", "lat": 38.199, "lon": -85.741, "rationale": "major events" }, "geometry": { "type": "Point", "coordinates": [ -85.741, 38.199 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Airport/SDF", "lat": 38.174, "lon": -85.736, "rationale": "regional gateway and workers" }, "geometry": { "type": "Point", "coordinates": [ -85.736, 38.174 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Preston/Indian Trail", "lat": 38.157, "lon": -85.694, "rationale": "Preston HIN + commerce" }, "geometry": { "type": "Point", "coordinates": [ -85.694, 38.157 ] } },
-{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Okolona", "lat": 38.138, "lon": -85.687, "rationale": "south/southeast terminus" }, "geometry": { "type": "Point", "coordinates": [ -85.687, 38.138 ] } },
-{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "26th/Russell", "lat": 38.259, "lon": -85.794, "rationale": "high-injury west Louisville node" }, "geometry": { "type": "Point", "coordinates": [ -85.794, 38.259 ] } },
-{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "Broadway/18th", "lat": 38.248, "lon": -85.78, "rationale": "bus transfer/equity" }, "geometry": { "type": "Point", "coordinates": [ -85.78, 38.248 ] } },
-{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "Taylor/Algonquin", "lat": 38.219, "lon": -85.785, "rationale": "Taylor Blvd safety corridor" }, "geometry": { "type": "Point", "coordinates": [ -85.785, 38.219 ] } },
-{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "Iroquois Park/New Cut", "lat": 38.167, "lon": -85.779, "rationale": "park + south Louisville catchment" }, "geometry": { "type": "Point", "coordinates": [ -85.779, 38.167 ] } },
-{ "type": "Feature", "properties": { "phase": 4, "line": "Gold", "station": "Portland", "lat": 38.266, "lon": -85.8, "rationale": "riverfront neighborhood and jobs" }, "geometry": { "type": "Point", "coordinates": [ -85.8, 38.266 ] } },
-{ "type": "Feature", "properties": { "phase": 4, "line": "Gold", "station": "Riverport", "lat": 38.185, "lon": -85.896, "rationale": "freight/employment district" }, "geometry": { "type": "Point", "coordinates": [ -85.896, 38.185 ] } },
-{ "type": "Feature", "properties": { "phase": 4, "line": "Gold", "station": "Cane Run/Shively", "lat": 38.204, "lon": -85.817, "rationale": "industrial corridor; rail reuse opportunity" }, "geometry": { "type": "Point", "coordinates": [ -85.817, 38.204 ] } },
-{ "type": "Feature", "properties": { "phase": 5, "line": "Purple", "station": "Downtown", "lat": 38.252, "lon": -85.758, "rationale": "core transfer" }, "geometry": { "type": "Point", "coordinates": [ -85.758, 38.252 ] } },
-{ "type": "Feature", "properties": { "phase": 5, "line": "Purple", "station": "St. Matthews", "lat": 38.249, "lon": -85.649, "rationale": "retail/employment center" }, "geometry": { "type": "Point", "coordinates": [ -85.649, 38.249 ] } },
-{ "type": "Feature", "properties": { "phase": 5, "line": "Purple", "station": "Westport Road", "lat": 38.285, "lon": -85.6, "rationale": "east-end feeder/park-and-ride" }, "geometry": { "type": "Point", "coordinates": [ -85.6, 38.285 ] } }
-]
+  "type": "FeatureCollection",
+  "name": "TARC Trainz v1.1 Stations",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-01",
+        "name": "Shawnee",
+        "lines": "RED, BLUE, PURPLE",
+        "line_count": 3,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.8235,
+          38.265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-02",
+        "name": "West Louisville Hub",
+        "lines": "RED, BLUE, PURPLE, GREEN",
+        "line_count": 4,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7925,
+          38.2575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-03",
+        "name": "Portland",
+        "lines": "",
+        "line_count": 0,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.784,
+          38.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-04",
+        "name": "Downtown / Waterfront",
+        "lines": "RED, BLUE, PURPLE, GREEN",
+        "line_count": 4,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7585,
+          38.255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-05",
+        "name": "NuLu",
+        "lines": "RED, BLUE, PURPLE, GREEN",
+        "line_count": 4,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7375,
+          38.2535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-06",
+        "name": "Medical District",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7465,
+          38.246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-07",
+        "name": "Old Louisville",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7545,
+          38.232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-08",
+        "name": "UofL",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7585,
+          38.2155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-09",
+        "name": "Clifton",
+        "lines": "RED",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7165,
+          38.255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-10",
+        "name": "St. Matthews",
+        "lines": "RED",
+        "line_count": 1,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6425,
+          38.252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-11",
+        "name": "Oxmoor",
+        "lines": "RED",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.615,
+          38.2465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-12",
+        "name": "Baxter Avenue",
+        "lines": "PURPLE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7245,
+          38.2395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-13",
+        "name": "Highlands",
+        "lines": "PURPLE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.712,
+          38.2295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-14",
+        "name": "Bardstown / Eastern Parkway",
+        "lines": "PURPLE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6955,
+          38.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-15",
+        "name": "Buechel",
+        "lines": "PURPLE",
+        "line_count": 1,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6505,
+          38.1965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-16",
+        "name": "Churchill Downs",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.771,
+          38.2035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-17",
+        "name": "Expo Center",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.739,
+          38.195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-18",
+        "name": "Airport",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.736,
+          38.174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-19",
+        "name": "UPS Worldport",
+        "lines": "BLUE",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.731,
+          38.145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-20",
+        "name": "Park DuValle",
+        "lines": "GREEN",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.801,
+          38.2225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-21",
+        "name": "Shively",
+        "lines": "GREEN",
+        "line_count": 1,
+        "station_type": "Major transfer hub",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Timed TARC transfer hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.822,
+          38.201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-22",
+        "name": "Iroquois",
+        "lines": "GREEN",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7805,
+          38.1605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-23",
+        "name": "PRP",
+        "lines": "GREEN",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.861,
+          38.153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "TT-24",
+        "name": "Valley Station",
+        "lines": "GREEN",
+        "line_count": 1,
+        "station_type": "Neighborhood station",
+        "accessible": "Yes \u2014 level boarding planned",
+        "bus_integration": "Local TARC connections"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.879,
+          38.113
+        ]
+      }
+    }
+  ]
 }

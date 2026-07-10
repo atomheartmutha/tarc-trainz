@@ -46,3 +46,5 @@ body.screenshot .controls,body.screenshot footer{display:none}body.screenshot .w
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#21182d;color:#fff}.leaflet-control-layers,.leaflet-control-zoom a{background:#21182d!important;color:#fff!important}
 @media(max-width:1050px){.workspace{grid-template-columns:220px 1fr}.story-panel{grid-column:1/-1}.principles{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.topbar,.hero-card{grid-template-columns:1fr;display:grid}.mascot{display:none}.workspace{grid-template-columns:1fr}.controls{order:2}.story-panel{order:3}.map-wrap{order:1;min-height:58vh}#map{height:58vh}.principles{grid-template-columns:1fr 1fr}.header-actions button{width:100%}}
+
+.swatch.circulator{background:#ffd447}.swatch.brt{background:#21d4e8}

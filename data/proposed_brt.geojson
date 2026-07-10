@@ -1,0 +1,210 @@
+{
+  "type": "FeatureCollection",
+  "name": "TARC Trainz BRT Network",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "BRT-DIXIE",
+        "corridor": "Dixie Rapid",
+        "mode": "Bus Rapid Transit",
+        "frequency": "Every 8\u201310 minutes",
+        "purpose": "Southwest Louisville to West Louisville Hub and Downtown",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -85.879,
+            38.113
+          ],
+          [
+            -85.861,
+            38.153
+          ],
+          [
+            -85.822,
+            38.201
+          ],
+          [
+            -85.801,
+            38.2225
+          ],
+          [
+            -85.7925,
+            38.2575
+          ],
+          [
+            -85.7585,
+            38.255
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "BRT-PRESTON",
+        "corridor": "Preston Rapid",
+        "mode": "Bus Rapid Transit",
+        "frequency": "Every 8\u201310 minutes",
+        "purpose": "Okolona, Airport, Expo, UofL, Medical District, and Downtown",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -85.694,
+            38.126
+          ],
+          [
+            -85.714,
+            38.149
+          ],
+          [
+            -85.736,
+            38.174
+          ],
+          [
+            -85.739,
+            38.195
+          ],
+          [
+            -85.7585,
+            38.2155
+          ],
+          [
+            -85.7465,
+            38.246
+          ],
+          [
+            -85.7585,
+            38.255
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "BRT-HURST",
+        "corridor": "Hurstbourne Crosstown Rapid",
+        "mode": "Bus Rapid Transit",
+        "frequency": "Every 10 minutes",
+        "purpose": "St. Matthews, Oxmoor, Jeffersontown, Buechel, and Fern Creek",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -85.6425,
+            38.252
+          ],
+          [
+            -85.615,
+            38.2465
+          ],
+          [
+            -85.576,
+            38.215
+          ],
+          [
+            -85.5635,
+            38.201
+          ],
+          [
+            -85.6505,
+            38.1965
+          ],
+          [
+            -85.588,
+            38.158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "BRT-OUTER",
+        "corridor": "Outer Loop Rapid",
+        "mode": "Bus Rapid Transit",
+        "frequency": "Every 10\u201312 minutes",
+        "purpose": "Southwest\u2013Airport\u2013Jefferson Mall\u2013Fern Creek crosstown trips",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -85.861,
+            38.153
+          ],
+          [
+            -85.8,
+            38.146
+          ],
+          [
+            -85.736,
+            38.174
+          ],
+          [
+            -85.689,
+            38.145
+          ],
+          [
+            -85.63,
+            38.142
+          ],
+          [
+            -85.588,
+            38.158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "BRT-WESTPORT",
+        "corridor": "Westport / Brownsboro Rapid",
+        "mode": "Bus Rapid Transit",
+        "frequency": "Every 10 minutes",
+        "purpose": "Downtown and NuLu to Clifton, St. Matthews, and northeast Louisville",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -85.7585,
+            38.255
+          ],
+          [
+            -85.7375,
+            38.2535
+          ],
+          [
+            -85.7165,
+            38.255
+          ],
+          [
+            -85.681,
+            38.269
+          ],
+          [
+            -85.6425,
+            38.252
+          ],
+          [
+            -85.59,
+            38.287
+          ]
+        ]
+      }
+    }
+  ]
+}
