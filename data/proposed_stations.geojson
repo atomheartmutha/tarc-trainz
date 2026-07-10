@@ -1,0 +1,33 @@
+{
+"type": "FeatureCollection",
+"name": "louisville_light_rail_station_concept_geojson_rebuild",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Dixie/Valley Station", "lat": 38.107, "lon": -85.868, "rationale": "southwest park-and-ride; Dixie HIN anchor" }, "geometry": { "type": "Point", "coordinates": [ -85.868, 38.107 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Dixie/PRP", "lat": 38.141, "lon": -85.844, "rationale": "large southwest catchment; bus transfer" }, "geometry": { "type": "Point", "coordinates": [ -85.844, 38.141 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Dixie/Shively", "lat": 38.195, "lon": -85.807, "rationale": "Shively commercial node; railbelt proximity" }, "geometry": { "type": "Point", "coordinates": [ -85.807, 38.195 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Russell/Broadway", "lat": 38.249, "lon": -85.787, "rationale": "west Louisville equity + high injury" }, "geometry": { "type": "Point", "coordinates": [ -85.787, 38.249 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Downtown Transit Mall", "lat": 38.252, "lon": -85.758, "rationale": "core transfer; tourism/jobs" }, "geometry": { "type": "Point", "coordinates": [ -85.758, 38.252 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "NuLu/Medical Center", "lat": 38.25, "lon": -85.738, "rationale": "hospitality, medical jobs, tourism" }, "geometry": { "type": "Point", "coordinates": [ -85.738, 38.25 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Highlands/Baxter", "lat": 38.242, "lon": -85.724, "rationale": "high-ridership nightlife corridor" }, "geometry": { "type": "Point", "coordinates": [ -85.724, 38.242 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Bardstown/Eastern Pkwy", "lat": 38.223, "lon": -85.705, "rationale": "University/Highlands transfer" }, "geometry": { "type": "Point", "coordinates": [ -85.705, 38.223 ] } },
+{ "type": "Feature", "properties": { "phase": 1, "line": "Red", "station": "Buechel", "lat": 38.192, "lon": -85.652, "rationale": "Bardstown Road safety terminus" }, "geometry": { "type": "Point", "coordinates": [ -85.652, 38.192 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Downtown/Convention Center", "lat": 38.252, "lon": -85.758, "rationale": "transfer to Red/Green; events" }, "geometry": { "type": "Point", "coordinates": [ -85.758, 38.252 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Old Louisville/UofL", "lat": 38.219, "lon": -85.761, "rationale": "student/job market" }, "geometry": { "type": "Point", "coordinates": [ -85.761, 38.219 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Churchill Downs", "lat": 38.202, "lon": -85.772, "rationale": "tourism/event demand" }, "geometry": { "type": "Point", "coordinates": [ -85.772, 38.202 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Fairgrounds/Expo Center", "lat": 38.199, "lon": -85.741, "rationale": "major events" }, "geometry": { "type": "Point", "coordinates": [ -85.741, 38.199 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Airport/SDF", "lat": 38.174, "lon": -85.736, "rationale": "regional gateway and workers" }, "geometry": { "type": "Point", "coordinates": [ -85.736, 38.174 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Preston/Indian Trail", "lat": 38.157, "lon": -85.694, "rationale": "Preston HIN + commerce" }, "geometry": { "type": "Point", "coordinates": [ -85.694, 38.157 ] } },
+{ "type": "Feature", "properties": { "phase": 2, "line": "Blue", "station": "Okolona", "lat": 38.138, "lon": -85.687, "rationale": "south/southeast terminus" }, "geometry": { "type": "Point", "coordinates": [ -85.687, 38.138 ] } },
+{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "26th/Russell", "lat": 38.259, "lon": -85.794, "rationale": "high-injury west Louisville node" }, "geometry": { "type": "Point", "coordinates": [ -85.794, 38.259 ] } },
+{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "Broadway/18th", "lat": 38.248, "lon": -85.78, "rationale": "bus transfer/equity" }, "geometry": { "type": "Point", "coordinates": [ -85.78, 38.248 ] } },
+{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "Taylor/Algonquin", "lat": 38.219, "lon": -85.785, "rationale": "Taylor Blvd safety corridor" }, "geometry": { "type": "Point", "coordinates": [ -85.785, 38.219 ] } },
+{ "type": "Feature", "properties": { "phase": 3, "line": "Green", "station": "Iroquois Park/New Cut", "lat": 38.167, "lon": -85.779, "rationale": "park + south Louisville catchment" }, "geometry": { "type": "Point", "coordinates": [ -85.779, 38.167 ] } },
+{ "type": "Feature", "properties": { "phase": 4, "line": "Gold", "station": "Portland", "lat": 38.266, "lon": -85.8, "rationale": "riverfront neighborhood and jobs" }, "geometry": { "type": "Point", "coordinates": [ -85.8, 38.266 ] } },
+{ "type": "Feature", "properties": { "phase": 4, "line": "Gold", "station": "Riverport", "lat": 38.185, "lon": -85.896, "rationale": "freight/employment district" }, "geometry": { "type": "Point", "coordinates": [ -85.896, 38.185 ] } },
+{ "type": "Feature", "properties": { "phase": 4, "line": "Gold", "station": "Cane Run/Shively", "lat": 38.204, "lon": -85.817, "rationale": "industrial corridor; rail reuse opportunity" }, "geometry": { "type": "Point", "coordinates": [ -85.817, 38.204 ] } },
+{ "type": "Feature", "properties": { "phase": 5, "line": "Purple", "station": "Downtown", "lat": 38.252, "lon": -85.758, "rationale": "core transfer" }, "geometry": { "type": "Point", "coordinates": [ -85.758, 38.252 ] } },
+{ "type": "Feature", "properties": { "phase": 5, "line": "Purple", "station": "St. Matthews", "lat": 38.249, "lon": -85.649, "rationale": "retail/employment center" }, "geometry": { "type": "Point", "coordinates": [ -85.649, 38.249 ] } },
+{ "type": "Feature", "properties": { "phase": 5, "line": "Purple", "station": "Westport Road", "lat": 38.285, "lon": -85.6, "rationale": "east-end feeder/park-and-ride" }, "geometry": { "type": "Point", "coordinates": [ -85.6, 38.285 ] } }
+]
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#16111f">
+  <meta name="description" content="TARC Trainz: a community-built vision for connected mobility in Louisville.">
+  <title>TARC Trainz v1.0</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#map">Skip to map</a>
+  <header class="topbar">
+    <div>
+      <div class="eyebrow">COMMUNITY-BUILT • OPEN DATA • LOUISVILLE</div>
+      <h1><span aria-hidden="true">🚊</span> TARC Trainz</h1>
+      <p>Louisville’s future is boarding.</p>
+    </div>
+    <div class="header-actions">
+      <button id="demoBtn" class="primary">▶ Play the 3-minute story</button>
+      <button id="screenshotBtn">📸 Screenshot mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-card">
+      <div>
+        <span class="sticker">GRAFFITI ENERGY</span>
+        <span class="sticker teal">SERIOUS DATA</span>
+        <span class="sticker gold">ACCESS FOR ALL</span>
+        <h2>A bus-and-train network designed around people—not one giant line.</h2>
+        <p>
+          TARC Trainz combines frequent buses, proposed light rail, safer streets,
+          accessible stations, neighborhood hubs, and live TARC vehicle data.
+        </p>
+      </div>
+      <div class="mascot" aria-label="Friendly original cartoon train">
+        <div class="train-face">◉‿◉</div>
+        <div class="train-name">LOU</div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="panel controls" aria-label="Map controls">
+        <h2>Explore the network</h2>
+        <p class="small">Turn layers on and off. Everything uses relative files, so it works on GitHub Pages.</p>
+
+        <div class="layer-list">
+          <label><input type="checkbox" data-layer="routes" checked> 🚈 Proposed Trainz</label>
+          <label><input type="checkbox" data-layer="stations" checked> 🚉 Proposed stations</label>
+          <label><input type="checkbox" data-layer="vehicles" checked> 🚌 TARC vehicle snapshot</label>
+          <label><input type="checkbox" data-layer="stops"> 📍 TARC bus stops</label>
+          <label><input type="checkbox" data-layer="shelters"> 🛖 Bus shelters</label>
+          <label><input type="checkbox" data-layer="injury"> ❤️ High Injury Network</label>
+          <label><input type="checkbox" data-layer="railroads"> 🛤 Existing railroads</label>
+          <label><input type="checkbox" data-layer="development"> 🏗 Development zones</label>
+          <label><input type="checkbox" data-layer="cameras"> 📹 Traffic cameras</label>
+          <label><input type="checkbox" data-layer="roads"> 🛣 Major roads</label>
+        </div>
+
+        <hr>
+        <h3>Try a real story</h3>
+        <button class="story" data-story="west">West End → jobs & healthcare</button>
+        <button class="story" data-story="tourism">NuLu + Highlands visitor loop</button>
+        <button class="story" data-story="airport">Airport + UPS worker connection</button>
+        <button class="story" data-story="access">Accessible mobility by default</button>
+
+        <div id="status" role="status" aria-live="polite">Loading Louisville data…</div>
+      </aside>
+
+      <section class="map-wrap">
+        <div id="map" aria-label="Interactive Louisville transit map"></div>
+        <div id="demoBanner" class="demo-banner hidden" aria-live="polite"></div>
+        <div class="map-key">
+          <span><i class="swatch route"></i> Trainz</span>
+          <span><i class="swatch bus"></i> TARC vehicles</span>
+          <span><i class="swatch injury"></i> High injury</span>
+        </div>
+      </section>
+
+      <aside class="panel story-panel">
+        <div class="graffiti-title">WHY THIS MATTERS</div>
+        <article id="storyCard">
+          <h2>One network. Many kinds of trips.</h2>
+          <p>
+            Rail is the fast backbone. TARC buses connect neighborhoods to stations,
+            fill crosstown gaps, and keep local access close to home.
+          </p>
+          <div class="metric-grid">
+            <div><strong>West End</strong><span>core network anchor</span></div>
+            <div><strong>NuLu + Highlands</strong><span>tourism and local business</span></div>
+            <div><strong>Airport + UPS</strong><span>workers and visitors</span></div>
+            <div><strong>Level boarding</strong><span>accessibility by default</span></div>
+          </div>
+        </article>
+        <div class="today-box">
+          <h3>Today vs. TARC Trainz</h3>
+          <div class="compare">
+            <div><span>Today</span><b>Disconnected trips</b></div>
+            <div><span>2050</span><b>Frequent, timed transfers</b></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="principles">
+      <article><h3>❤️ Equity</h3><p>West Louisville is a primary anchor, not an afterthought.</p></article>
+      <article><h3>♿ Accessibility</h3><p>Level boarding, shelters, audible information, and safer crossings.</p></article>
+      <article><h3>⚡ Speed</h3><p>Frequent lines, useful transfers, and crosstown connections.</p></article>
+      <article><h3>🎨 Tourism</h3><p>Downtown, NuLu, Highlands, Waterfront, Churchill, and the airport.</p></article>
+      <article><h3>🏗 Economy</h3><p>Better access to jobs, small businesses, education, and healthcare.</p></article>
+      <article><h3>🛡 Safety</h3><p>Transit investment paired with High Injury Network redesigns.</p></article>
+    </section>
+
+    <footer>
+      Built with Louisville Metro open data, TARC data, community imagination, and an unreasonable love of trains.
+      <br><small>Concept demo—not an official TARC or Louisville Metro project.</small>
+    </footer>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
