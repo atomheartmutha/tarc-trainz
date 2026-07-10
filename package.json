@@ -1,0 +1,23 @@
+{
+  "name": "trainz",
+  "version": "1.0.0",
+  "description": "A playful, data-driven Louisville mobility demo built for GitHub Pages.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atomheartmutha/tarc-trainz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/atomheartmutha/tarc-trainz/issues"
+  },
+  "homepage": "https://github.com/atomheartmutha/tarc-trainz#readme",
+  "dependencies": {
+    "gtfs-realtime-bindings": "^2.1.0"
+  }
+}
